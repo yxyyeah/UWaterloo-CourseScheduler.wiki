@@ -19,7 +19,7 @@ The client desktop application follows platform conventions.
 - Saves custom theme preference to local file storage.
 
 ## Web service
-- [APIs](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/APIs)
+- [APIs](https://github.com/yxyyeah/UWaterloo-CourseScheduler/wiki/APIs)
 - Leveraging Google Cloud Database to minimize setup overhead and computational demands on user devices, paving the way for seamless integration with mobile platforms.
 - Utilizing Google Cloud Services to handle HTTPS requests, streamlining operations and enhancing responsiveness for the same purpose.
 
@@ -39,4 +39,4 @@ The access to the database is achieved using HTTPS requests, and the implementat
 
 ## Scheduling Algorithms
 
-[Schedule Algo Design](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/Schedule-Algo-Design)
+[Schedule Algo Design](https://github.com/yxyyeah/UWaterloo-CourseScheduler/wiki/Schedule-Algo-Design)
